@@ -1413,7 +1413,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Exploder
   _explosionRadius: 10
-  _explosionForce: 500
+  _explosionForce: 40
+  _baseScale: 5
 --- !u!114 &1558453832
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1445,7 +1446,7 @@ MonoBehaviour:
   _colorChanger: {fileID: 1558453830}
   _minCount: 2
   _maxCount: 6
-  _spawnOffset: 0.2
+  _spawnOffset: 1
 --- !u!4 &1558453834
 Transform:
   m_ObjectHideFlags: 0

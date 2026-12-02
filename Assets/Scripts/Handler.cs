@@ -22,11 +22,14 @@ public class Handler : MonoBehaviour
 
     private void OnCubeHit(Cube cube)
     {
+        List<Cube> newCubes = null;
+
         if (Random.Range(MinChance, MaxChance) < cube.SplitChance)
         {
-            List<Cube> newCubes = _spawner.GenerateCubesList(cube);
-            _exploder.Explode(newCubes, cube.transform.position);
+            newCubes = _spawner.GenerateCubesList(cube);
         }
+
+        _exploder.Explode(cube, newCubes);
 
         Destroy(cube.gameObject);
     }

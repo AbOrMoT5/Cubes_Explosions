@@ -31,7 +31,7 @@ public class Spawner : MonoBehaviour
 
         Vector3 position = source.transform.position + Random.insideUnitSphere * _spawnOffset;
         Vector3 scale = source.transform.localScale / ScaleDivider;
-
+        
         cube.Init(source.SplitChance / ChanceDivider, scale, position);
         _colorChanger.SetRandomColor(cube.Renderer);
 
